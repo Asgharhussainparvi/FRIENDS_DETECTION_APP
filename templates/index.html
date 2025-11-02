@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Personality Mirror</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      background-color: black;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      width: 100vw;
+    }
+    .mirror {
+      width: 100vw;
+      height: 100vh;
+      object-fit: cover;
+      transform: scaleX(-1); /* Mirror effect */
+    }
+    .overlay {
+      position: absolute;
+      top: 30px;
+      width: 100%;
+      text-align: center;
+      color: #00ffcc;
+      font-size: 2rem;
+      font-weight: bold;
+      text-shadow: 0 0 25px #00ffff;
+    }
+  </style>
+</head>
+<body>
+  <div class="overlay">🪞 AI Personality Mirror</div>
+  <img src="{{ url_for('video_feed') }}" class="mirror" alt="Webcam Feed">
+</body>
+</html>
